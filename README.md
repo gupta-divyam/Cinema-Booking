@@ -1,9 +1,15 @@
 # Cinema Booking
 
-A cinema reservation simulator with a 6×8 seating grid. Book or cancel seats using a reservation ID. Tickets cost Rs. 150 per seat in the simulation.
+A terminal-based cinema booking simulator with 48 seats per screening and tickets priced at Rs. 150 each.
 
-Run `python3 main.py`. Reservations are saved locally in `reservations.json`. This is not a real payment system.
+## Run
 
-Requires Python 3. No external packages needed.
+```sh
+python3 main.py
+```
 
-Python practice project developed with AI assistance.
+Choose a date within the next seven days and a show at 10 AM, 1 PM, 4 PM or 7 PM. Enter seats such as `A1 A2` to book, and keep the booking ID for cancellation. Each screening has its own JSON reservation file.
+
+`booking.py` handles reservations and storage; `main.py` handles the menu. Keep both files together. Run one copy at a time. No real payments are processed.
+
+Python 3 standard library only. Developed with AI assistance.
